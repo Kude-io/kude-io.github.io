@@ -92,7 +92,7 @@ a:hover { color: var(--kude-color-link-hover); }
 .site-header { padding-block: var(--kude-space-6); }
 
 .logo { display: inline-flex; color: var(--kude-color-text); }
-.logo svg { height: 2rem; width: auto; }
+.logo svg { height: 3rem; width: auto; }
 
 /* Hero ------------------------------------------------------------------ */
 
