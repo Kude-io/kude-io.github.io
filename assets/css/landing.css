@@ -93,13 +93,7 @@ a:hover { color: var(--kude-color-link-hover); }
   .wrap { padding-inline: var(--kude-layout-gutter-lg); }
 }
 
-/* At least one screen tall, so a menu link always puts the section's line at the
-   top of the screen, including the last section. */
 .section {
-  display: flex;
-  align-items: center;
-  min-height: 100vh;
-  min-height: 100svh;
   padding-block: var(--kude-space-section);
   border-top: var(--kude-border-width) solid var(--kude-color-border-strong);
 }
